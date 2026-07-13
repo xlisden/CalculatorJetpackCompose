@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="first_number">First Number</string>
+    <string name="msg_first_number">Enter the first number</string>
+    <string name="msg_second_number">Enter the second number</string>
+    <string name="second_number">Second Number</string>
+    <string name="add">Add</string>
+    <string name="subtract">Subtract</string>
+    <string name="multiply">Multiply</string>
+    <string name="divide">Divide</string>
+    <string name="calculate">Calculate</string>
+    <string name="result">Result: </string>
+</resources>
